@@ -129,3 +129,8 @@ good_generate()
 good_generate()
 ```
 :::
+
+## Choosing a seed: do not reuse common values like 42, 123
+
+[TODO: expand on this point; I had my mind changed about this by this blog post: https://blog.genesmindsmachines.com/p/if-your-random-seed-is-42-i-will]
+
